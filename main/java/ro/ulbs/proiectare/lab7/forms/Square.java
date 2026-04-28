@@ -6,7 +6,7 @@ public class Square  extends Form {
     public Square() {
         super();
     }
-
+//
     public Square (float side, String color) {
         super(color);
         this.side = side;
